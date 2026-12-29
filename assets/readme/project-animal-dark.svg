@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="title desc">
+  <title id="title">Animal Image Classification</title>
+  <desc id="desc">A field-note illustration of a scanned image specimen with classification regions.</desc>
+  <rect width="840" height="420" fill="#11101e"/>
+  <path d="M0 70H840M0 350H840M40 0V420M800 0V420" stroke="#f5f4fb" stroke-opacity=".1"/>
+  <text x="48" y="48" fill="#84e2cf" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">PROJECT PLATE / 02</text>
+  <text x="48" y="105" fill="#f5f4fb" font-family="Arial, sans-serif" font-size="43" font-weight="700">Animal Image Classification</text>
+  <text x="48" y="148" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="27">Visual input examined to recognize animal categories.</text>
+  <rect x="77" y="180" width="278" height="143" fill="#0b0a16" stroke="#c3a9ff" stroke-width="3"/>
+  <path d="M95 302l60-58 36 27 59-66 89 97" fill="none" stroke="#84e2cf" stroke-width="3"/>
+  <circle cx="219" cy="247" r="45" fill="none" stroke="#9c76ff" stroke-width="2" stroke-dasharray="7 7"/>
+  <path d="M145 203h46v44h-46zM242 236h59v48h-59z" fill="none" stroke="#84e2cf" stroke-opacity=".8"/>
+  <path d="M391 252h90" stroke="#f5f4fb" stroke-opacity=".2"/>
+  <path d="M481 252l-14-10v20z" fill="#84e2cf"/>
+  <g transform="translate(585 251)">
+    <circle r="69" fill="#0b0a16" stroke="#9c76ff" stroke-width="2"/>
+    <circle r="47" fill="none" stroke="#84e2cf" stroke-opacity=".7" stroke-dasharray="3 7"/>
+    <path d="M-23-8q0-24 23-24t23 24v24q-23 23-46 0z" fill="none" stroke="#c3a9ff" stroke-width="3"/>
+    <circle cx="-9" cy="-4" r="3" fill="#84e2cf"/><circle cx="9" cy="-4" r="3" fill="#84e2cf"/>
+  </g>
+  <path d="M690 196h88M690 221h61M690 246h78M690 271h47" stroke="#9c76ff" stroke-width="4"/>
+  <text x="690" y="302" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="17">CLASSIFY</text>
+  <text x="690" y="326" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="17">RECOGNIZE</text>
+  <text x="48" y="385" fill="#c3a9ff" font-family="Arial, sans-serif" font-size="21">TOOLS NOT SPECIFIED IN PORTFOLIO</text>
+  <circle cx="786" cy="383" r="5" fill="#84e2cf"/>
+</svg>

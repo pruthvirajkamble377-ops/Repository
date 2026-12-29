@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Pruthviraj Kamble | Computer Science Engineering Student</title>
+  <desc id="desc">A dark technical field-note banner with an orbiting signal diagram and a statement about building what comes next.</desc>
+  <style>
+    .orbit { transform-box: fill-box; transform-origin: center; animation: orbit 42s linear infinite; }
+    .pulse { animation: pulse 7s ease-in-out infinite; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes pulse { 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { .orbit, .pulse { animation: none; } }
+  </style>
+  <rect width="1200" height="400" fill="#0b0a16"/>
+  <path d="M0 56H1200M0 344H1200M760 0V400" fill="none" stroke="#f5f4fb" stroke-opacity=".08"/>
+  <path d="M40 0V400M80 0V400M120 0V400M160 0V400M200 0V400M240 0V400M280 0V400M320 0V400M360 0V400M400 0V400M440 0V400M480 0V400M520 0V400M560 0V400M600 0V400M640 0V400M680 0V400M720 0V400" stroke="#f5f4fb" stroke-opacity=".025"/>
+  <path d="M60 45h28" stroke="#84e2cf" stroke-width="3"/>
+  <text x="100" y="51" fill="#84e2cf" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">FIELD NOTES / 01</text>
+  <text x="60" y="137" fill="#f5f4fb" font-family="Arial, sans-serif" font-size="82" font-weight="700">Pruthviraj</text>
+  <text x="60" y="215" fill="#c3a9ff" font-family="Arial, sans-serif" font-size="82" font-weight="700">Kamble.</text>
+  <text x="60" y="261" fill="#f5f4fb" font-family="Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="1">COMPUTER SCIENCE ENGINEERING STUDENT</text>
+  <text x="60" y="313" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="36">Curious about how technology works.</text>
+  <text x="60" y="357" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="36">Ready to build what comes next.</text>
+  <g transform="translate(965 200)">
+    <circle r="125" fill="#11101e" stroke="#f5f4fb" stroke-opacity=".16"/>
+    <ellipse class="orbit" rx="150" ry="61" fill="none" stroke="#9c76ff" stroke-width="2" transform="rotate(-34)"/>
+    <ellipse class="orbit" rx="144" ry="50" fill="none" stroke="#84e2cf" stroke-opacity=".75" transform="rotate(48)"/>
+    <circle r="82" fill="none" stroke="#c3a9ff" stroke-opacity=".52" stroke-dasharray="2 10"/>
+    <path d="M-85 20h28l17-38 22 70 22-50 17 18h42" fill="none" stroke="#84e2cf" stroke-width="4" stroke-linecap="square"/>
+    <circle class="pulse" cx="43" cy="-45" r="8" fill="#c3a9ff"/>
+    <circle cx="-100" cy="-57" r="5" fill="#84e2cf"/>
+    <circle cx="104" cy="57" r="5" fill="#9c76ff"/>
+  </g>
+  <path d="M820 355h290" stroke="#f5f4fb" stroke-opacity=".22"/>
+  <text x="820" y="379" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">LEARNING / BUILDING / REPEATING</text>
+</svg>

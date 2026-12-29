@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-labelledby="title">
+  <title id="title">Signal field divider</title>
+  <rect width="1200" height="52" fill="#f5f4f8"/>
+  <path d="M0 26H390l17-12 17 24 18-24 17 12H1200" fill="none" stroke="#171528" stroke-opacity=".2"/>
+  <path d="M390 26l17-12 17 24 18-24 17 12" fill="none" stroke="#007565" stroke-width="2"/>
+  <circle cx="459" cy="26" r="4" fill="#7652d0"/>
+</svg>

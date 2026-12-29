@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+  <title id="title">Keep learning. Keep building.</title>
+  <desc id="desc">A closing field note for Pruthviraj Kamble, drawn as a quiet signal trace.</desc>
+  <style>
+    .trace { stroke-dasharray: 500; stroke-dashoffset: 500; animation: draw 12s ease-in-out infinite alternate; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; stroke-dashoffset: 0; } }
+  </style>
+  <rect width="1200" height="190" fill="#0b0a16"/>
+  <path d="M0 32H1200M0 158H1200" stroke="#f5f4fb" stroke-opacity=".12"/>
+  <text x="48" y="88" fill="#f5f4fb" font-family="Arial, sans-serif" font-size="41" font-weight="700">Pruthviraj Kamble</text>
+  <text x="48" y="132" fill="#a7a5bb" font-family="Arial, sans-serif" font-size="30">Keep learning. Keep building.</text>
+  <path class="trace" d="M650 111h92l24-44 35 75 29-52 29 21h193" fill="none" stroke="#84e2cf" stroke-width="3"/>
+  <circle cx="859" cy="90" r="7" fill="#9c76ff"/>
+  <text x="1045" y="142" fill="#c3a9ff" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">END / NEXT</text>
+</svg>

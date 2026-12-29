@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pruthviraj Kamble's skills</title>
+  <desc id="desc">Three field-note columns group HTML and CSS under web, Java and Python under programming, and Linux under environment.</desc>
+  <rect width="1200" height="300" fill="#eeedf4"/>
+  <path d="M0 58H1200M0 254H1200M400 58V254M800 58V254" stroke="#171528" stroke-opacity=".17"/>
+  <text x="48" y="40" fill="#007565" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">TOOL INDEX / 05</text>
+  <g transform="translate(48 0)">
+    <text x="0" y="111" fill="#6244b0" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="2">WEB</text>
+    <text x="0" y="179" fill="#171528" font-family="Arial, sans-serif" font-size="47" font-weight="700">HTML / CSS</text>
+    <path d="M0 207h244" stroke="#007565" stroke-width="3"/>
+  </g>
+  <g transform="translate(448 0)">
+    <text x="0" y="111" fill="#6244b0" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="2">PROGRAMMING</text>
+    <text x="0" y="179" fill="#171528" font-family="Arial, sans-serif" font-size="47" font-weight="700">JAVA / PYTHON</text>
+    <path d="M0 207h300" stroke="#7652d0" stroke-width="3"/>
+  </g>
+  <g transform="translate(848 0)">
+    <text x="0" y="111" fill="#6244b0" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="2">ENVIRONMENT</text>
+    <text x="0" y="179" fill="#171528" font-family="Arial, sans-serif" font-size="47" font-weight="700">LINUX</text>
+    <path d="M0 207h244" stroke="#007565" stroke-width="3"/>
+  </g>
+  <circle cx="1152" cy="40" r="6" fill="#007565"/>
+</svg>

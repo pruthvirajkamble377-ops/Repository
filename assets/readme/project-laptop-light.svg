@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="title desc">
+  <title id="title">Laptop Price Prediction</title>
+  <desc id="desc">A field-note illustration of a laptop, feature lines, and a plotted price signal.</desc>
+  <rect width="840" height="420" fill="#eeedf4"/>
+  <path d="M0 70H840M0 350H840M40 0V420M800 0V420" stroke="#171528" stroke-opacity=".12"/>
+  <text x="48" y="48" fill="#007565" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">PROJECT PLATE / 01</text>
+  <text x="48" y="105" fill="#171528" font-family="Arial, sans-serif" font-size="43" font-weight="700">Laptop Price Prediction</text>
+  <text x="48" y="148" fill="#545265" font-family="Arial, sans-serif" font-size="27">Laptop features as signals for estimating market price.</text>
+  <g transform="translate(0 10)">
+    <path d="M93 258h56l25-57h300l28 57h35l26 22H72z" fill="#f5f4f8" stroke="#6244b0" stroke-width="3"/>
+    <rect x="196" y="177" width="255" height="82" rx="2" fill="#f5f4f8" stroke="#7652d0" stroke-width="4"/>
+    <path d="M220 235h196" stroke="#171528" stroke-opacity=".2"/>
+    <text x="220" y="207" fill="#007565" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">FEATURE TRACE</text>
+    <path d="M220 226l33-6 28 8 38-20 33 12 31-28 33 6" fill="none" stroke="#007565" stroke-width="4"/>
+    <circle cx="416" cy="192" r="5" fill="#6244b0"/>
+    <path d="M563 239h226" stroke="#171528" stroke-opacity=".2"/>
+    <path d="M568 224h44M568 204h91M568 184h67" stroke="#7652d0" stroke-width="4"/>
+    <text x="568" y="276" fill="#545265" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">MACHINE LEARNING</text>
+    <circle cx="110" cy="196" r="28" fill="none" stroke="#007565" stroke-opacity=".8"/>
+    <path d="M110 179v34M93 196h34" stroke="#007565"/>
+  </g>
+  <text x="48" y="385" fill="#6244b0" font-family="Arial, sans-serif" font-size="21">TOOLS NOT SPECIFIED IN PORTFOLIO</text>
+  <circle cx="786" cy="383" r="5" fill="#007565"/>
+</svg>

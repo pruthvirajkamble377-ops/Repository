@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="ambient-bg" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Pruthviraj Kamble home">PK<span>.</span></a>
@@ -29,7 +32,7 @@
     <section class="hero shell" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> Computer Science Engineering Student</p>
-        <h1>Pruthviraj<br><span class="gradient-text">Kamble.</span></h1>
+        <h1><span class="title-line">Pruthviraj</span><br><span class="title-line gradient-text">Kamble.</span></h1>
         <p class="hero-intro">Curious about how technology works. Ready to build what comes next.</p>
         <p class="hero-description">I’m a Computer Science diploma student exploring software, intelligent systems, and thoughtful web experiences. I enjoy turning new ideas into practical projects and learning something with every build.</p>
         <div class="hero-actions">
@@ -40,6 +43,12 @@
       </div>
 
       <div class="hero-visual" aria-label="Profile portrait">
+        <div class="home-orb" aria-hidden="true">
+          <span class="orb-core"></span>
+          <span class="orb-ring orb-ring-one"></span>
+          <span class="orb-ring orb-ring-two"></span>
+          <span class="orb-ring orb-ring-three"></span>
+        </div>
         <div class="portrait-frame">
           <!-- Replace this sample portrait with your own image. -->
           <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Sample portrait placeholder; replace with a photo of Pruthviraj">
@@ -49,6 +58,10 @@
         <div class="orbit orbit-two" aria-hidden="true"></div>
         <span class="visual-index" aria-hidden="true">01 / 06</span>
         <span class="visual-mark" aria-hidden="true">✳</span>
+      </div>
+      <div class="hero-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
       </div>
       <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
     </section>
@@ -118,13 +131,33 @@
           <p class="section-aside">Exploring practical applications of machine learning and computer vision.</p>
         </div>
         <div class="projects-grid">
-          <article class="project-card project-card-laptop">
-            <div class="project-art laptop-art" aria-hidden="true"><span class="art-label">DATA / 01</span><div class="laptop-graphic"><div class="laptop-screen"><span>PRICE</span><strong>↗</strong><i></i><i></i><i></i></div><div class="laptop-base"></div></div><span class="art-orbit"></span></div>
-            <div class="project-info"><div class="project-meta"><span>01</span><span>Machine Learning</span></div><h3>Laptop Price Prediction</h3><p>Explores how laptop specifications and features can be used to estimate a device’s market price.</p><a class="project-link" href="#contact">Discuss this project <span aria-hidden="true">↗</span></a></div>
+          <article class="project-card project-card-laptop" tabindex="0">
+            <div class="project-card-inner">
+              <div class="project-card-front">
+                <div class="project-art laptop-art" aria-hidden="true"><span class="art-label">DATA / 01</span><div class="laptop-graphic"><div class="laptop-screen"><span>PRICE</span><strong>↗</strong><i></i><i></i><i></i></div><div class="laptop-base"></div></div><span class="art-orbit"></span></div>
+                <div class="project-info"><div class="project-meta"><span>01</span><span>Machine Learning</span></div><h3>Laptop Price Prediction</h3><p>Explores how laptop specifications and features can be used to estimate a device’s market price.</p><a class="project-link" href="#contact">Discuss this project <span aria-hidden="true">↗</span></a></div>
+              </div>
+              <div class="project-card-back">
+                <span class="back-number">01 / MACHINE LEARNING</span>
+                <h3>Laptop Price Prediction</h3>
+                <p>Explores how laptop specifications and features can be used to estimate a device’s market price.</p>
+                <span class="back-hint">Hover to flip · Tap to focus</span>
+              </div>
+            </div>
           </article>
-          <article class="project-card project-card-animal">
-            <div class="project-art animal-art" aria-hidden="true"><span class="art-label">VISION / 02</span><div class="animal-graphic"><span class="animal-sun"></span><span class="animal-ring"></span><span class="animal-letter">A</span><span class="animal-scan"></span></div><span class="art-corner">CLASSIFY<br> / RECOGNIZE</span></div>
-            <div class="project-info"><div class="project-meta"><span>02</span><span>Computer Vision</span></div><h3>Animal Image Classification</h3><p>Explores image classification by recognizing animal categories from visual input.</p><a class="project-link" href="#contact">Discuss this project <span aria-hidden="true">↗</span></a></div>
+          <article class="project-card project-card-animal" tabindex="0">
+            <div class="project-card-inner">
+              <div class="project-card-front">
+                <div class="project-art animal-art" aria-hidden="true"><span class="art-label">VISION / 02</span><div class="animal-graphic"><span class="animal-sun"></span><span class="animal-ring"></span><span class="animal-letter">A</span><span class="animal-scan"></span></div><span class="art-corner">CLASSIFY<br> / RECOGNIZE</span></div>
+                <div class="project-info"><div class="project-meta"><span>02</span><span>Computer Vision</span></div><h3>Animal Image Classification</h3><p>Explores image classification by recognizing animal categories from visual input.</p><a class="project-link" href="#contact">Discuss this project <span aria-hidden="true">↗</span></a></div>
+              </div>
+              <div class="project-card-back">
+                <span class="back-number">02 / COMPUTER VISION</span>
+                <h3>Animal Image Classification</h3>
+                <p>Explores image classification by recognizing animal categories from visual input.</p>
+                <span class="back-hint">Hover to flip · Tap to focus</span>
+              </div>
+            </div>
           </article>
         </div>
       </div>
