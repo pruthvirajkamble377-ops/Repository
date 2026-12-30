@@ -1,6 +1,6 @@
 <picture>
 	<source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
-	<img src="assets/readme/hero-light.svg" alt="Pruthviraj Kamble, Computer Science Engineering diploma student. Curious about how technology works. Ready to build what comes next." width="1200">
+	<img src="assets/readme/hero-light.svg" alt="Pruthviraj Kamble, csee  diploma student. Curious about how technology works. Ready to build what comes next." width="1200">
 </picture>
 
 <p align="center"><a href="https://github.com/pruthvirajkamble377-ops/Repository">GitHub repository</a> &nbsp; / &nbsp; Government Polytechnic, Sadalga</p>
